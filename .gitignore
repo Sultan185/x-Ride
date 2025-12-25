@@ -5,6 +5,8 @@
 /vendor
 .env
 /storage/keys/*.json
+/storage/keys/
+/storage/keys/*.json
 .DS_Store
 .env.backup
 .phpunit.result.cache
